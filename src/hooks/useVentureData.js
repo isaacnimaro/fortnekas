@@ -58,7 +58,8 @@ export const useVentureData = () => {
   // Fetch initial data
   const fetchData = async () => {
     try {
-      const response = await fetch('/api/ventures');
+      const API_BASE = import.meta.env.VITE_API_URL || '';
+      const response = await fetch(`${API_BASE}/api/ventures`);
       if (!response.ok) {
         throw new Error('Failed to load venture statistics');
       }
@@ -79,7 +80,8 @@ export const useVentureData = () => {
     const connectWS = () => {
       // Determine WebSocket Protocol (ws or wss)
       const protocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
-      const wsUrl = `${protocol}//${window.location.host}/ws`;
+      const defaultWs = `${protocol}//${window.location.host}/ws`;
+      const wsUrl = import.meta.env.VITE_WS_URL || defaultWs;
       
       console.log('Connecting to WebSocket:', wsUrl);
       const ws = new WebSocket(wsUrl);

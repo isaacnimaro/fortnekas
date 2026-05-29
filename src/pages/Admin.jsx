@@ -50,7 +50,8 @@ const Admin = () => {
     setAuthLoading(true);
     setAuthError('');
     try {
-      const response = await fetch('/api/verify-passcode', {
+      const API_BASE = import.meta.env.VITE_API_URL || '';
+      const response = await fetch(`${API_BASE}/api/verify-passcode`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ passcode })
@@ -84,7 +85,8 @@ const Admin = () => {
     setLeadsLoading(true);
     setLeadsError('');
     try {
-      const response = await fetch(`/api/leads?passcode=${encodeURIComponent(passcode)}`);
+      const API_BASE = import.meta.env.VITE_API_URL || '';
+      const response = await fetch(`${API_BASE}/api/leads?passcode=${encodeURIComponent(passcode)}`);
       const data = await response.json();
       if (response.ok) {
         setLeads(data);
@@ -110,7 +112,8 @@ const Admin = () => {
     if (!isAuthenticated || !passcode) return;
 
     const protocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
-    const wsUrl = `${protocol}//${window.location.host}/ws`;
+    const defaultWs = `${protocol}//${window.location.host}/ws`;
+    const wsUrl = import.meta.env.VITE_WS_URL || defaultWs;
     let ws = new WebSocket(wsUrl);
 
     ws.onmessage = (event) => {
@@ -193,7 +196,8 @@ const Admin = () => {
   const handleDeleteLead = async (leadId) => {
     if (!window.confirm('Are you sure you want to permanently delete this session booking request?')) return;
     try {
-      const response = await fetch(`/api/leads/${leadId}`, {
+      const API_BASE = import.meta.env.VITE_API_URL || '';
+      const response = await fetch(`${API_BASE}/api/leads/${leadId}`, {
         method: 'DELETE',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ passcode })
@@ -216,7 +220,8 @@ const Admin = () => {
     setSaveMessage({ text: '', type: '' });
 
     try {
-      const response = await fetch('/api/ventures', {
+      const API_BASE = import.meta.env.VITE_API_URL || '';
+      const response = await fetch(`${API_BASE}/api/ventures`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

@@ -34,7 +34,8 @@ const BookCall = () => {
     setErrorMsg('');
     
     try {
-      const response = await fetch('/api/leads', {
+      const API_BASE = import.meta.env.VITE_API_URL || '';
+      const response = await fetch(`${API_BASE}/api/leads`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'
