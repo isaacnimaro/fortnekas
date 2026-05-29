@@ -1,0 +1,114 @@
+.about-section {
+  padding: 10rem 0;
+  background-color: #03070C;
+  position: relative;
+  overflow: hidden;
+}
+
+.animated-bg-graph {
+  position: absolute;
+  top: 0;
+  right: -10%;
+  width: 60%;
+  height: 100%;
+  background-image: repeating-linear-gradient(90deg, rgba(255,255,255,0.02) 0px, rgba(255,255,255,0.02) 1px, transparent 1px, transparent 100px),
+                    repeating-linear-gradient(0deg, rgba(255,255,255,0.02) 0px, rgba(255,255,255,0.02) 1px, transparent 1px, transparent 100px);
+  z-index: 1;
+  opacity: 0.5;
+  transform: perspective(500px) rotateY(-15deg);
+}
+
+.animated-bg-graph::after {
+  content: '';
+  position: absolute;
+  top: 30%;
+  left: 0;
+  width: 150%;
+  height: 2px;
+  background: var(--color-primary);
+  box-shadow: var(--border-glow);
+  transform: rotate(-15deg);
+  animation: moveLine 10s linear infinite;
+  opacity: 0.3;
+}
+
+@keyframes moveLine {
+  0% { transform: rotate(-15deg) translateY(0); }
+  50% { transform: rotate(-15deg) translateY(-50px); }
+  100% { transform: rotate(-15deg) translateY(0); }
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+  position: relative;
+  z-index: 2;
+}
+
+.about-left {
+  flex: 1;
+}
+
+.about-statement {
+  font-size: clamp(2.5rem, 4vw, 4rem);
+  line-height: 1.2;
+  color: var(--color-text-light);
+}
+
+.about-right {
+  flex: 1;
+}
+
+.about-content {
+  padding: 3rem;
+  border-left: 3px solid var(--color-primary);
+}
+
+.about-content p {
+  font-size: 1.15rem;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+  color: var(--color-text);
+}
+
+.about-content p:last-of-type {
+  margin-bottom: 2.5rem;
+}
+
+.about-stats {
+  display: flex;
+  gap: 3rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 2rem;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-value {
+  font-family: var(--font-heading);
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text);
+}
+
+@media (max-width: 992px) {
+  .about-container {
+    flex-direction: column;
+  }
+  
+  .about-content {
+    padding: 2rem;
+  }
+}

@@ -1,0 +1,55 @@
+.why-invest-section {
+  padding: 8rem 0;
+  background-color: var(--color-bg);
+}
+
+.reasons-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 3rem;
+  text-align: center;
+}
+
+.reason-card {
+  padding: 3rem 2rem;
+  background: rgba(255, 255, 255, 0.01);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  border-radius: 8px;
+  transition: all 0.4s ease;
+}
+
+.reason-card:hover {
+  background: rgba(255, 255, 255, 0.03);
+  border-color: rgba(255, 140, 43, 0.3);
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.reason-icon-wrapper {
+  color: var(--color-primary);
+  margin-bottom: 2rem;
+  display: inline-flex;
+  padding: 1.5rem;
+  background: rgba(255, 140, 43, 0.05);
+  border-radius: 50%;
+  border: 1px solid rgba(255, 140, 43, 0.1);
+  transition: all 0.4s ease;
+}
+
+.reason-card:hover .reason-icon-wrapper {
+  background: rgba(255, 140, 43, 0.1);
+  transform: scale(1.1);
+  box-shadow: var(--border-glow);
+}
+
+.reason-title {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: var(--color-text-light);
+}
+
+.reason-text {
+  font-size: 1.1rem;
+  color: var(--color-text);
+  opacity: 0.8;
+}

@@ -1,0 +1,182 @@
+{
+  "fnhf": {
+    "id": "fnhf",
+    "title": "FORT NEKAS HEDGE FUND",
+    "subtitle": "Institutional-grade quantitative strategies.",
+    "theme": "finance",
+    "overview": "The Fort Nekas Hedge Fund utilizes advanced algorithmic models and deep fundamental analysis to capture alpha across global equities and derivatives markets. Designed strictly for capital preservation and high-yield consistent returns over long investment horizons. Following a successful 65% ROI from our past financial year, Trumps new administration policies provide for once in a lifetime opportunity to 2x (the stock markets is already 26.7% up a high last seen early 2020) this yield in a space of 4 years. We look forward to sharing the spoils with our on coming investors. Book a session to find out more.",
+    "accentColor": "#FF8C2B",
+    "stats": [
+      {
+        "label": "AUM",
+        "value": "$87M+"
+      },
+      {
+        "label": "YTD Return",
+        "value": "56.2%"
+      },
+      {
+        "label": "Sharpe Ratio",
+        "value": "5.1"
+      }
+    ],
+    "chartData": [
+      {
+        "name": "2020",
+        "value": 100
+      },
+      {
+        "name": "2021",
+        "value": 97
+      },
+      {
+        "name": "2022",
+        "value": 184
+      },
+      {
+        "name": "2023",
+        "value": 156
+      },
+      {
+        "name": "2024",
+        "value": 214
+      },
+      {
+        "name": "2025",
+        "value": 367
+      }
+    ],
+    "features": [
+      {
+        "title": "Risk-Adjusted Alpha",
+        "text": "Proprietary hedging models ensuring minimal drawdown during market corrections.",
+        "iconName": "ShieldCheck"
+      },
+      {
+        "title": "Algorithmic Execution",
+        "text": "Low-latency infrastructure executing thousands of trades with minimal slippage.",
+        "iconName": "Activity"
+      }
+    ]
+  },
+  "divan": {
+    "id": "divan",
+    "title": "FORT NEKAS DIVAN",
+    "subtitle": "Building legacies in luxury real estate.",
+    "theme": "realestate",
+    "overview": "Divan focuses on the acquisition, development, and management of ultra-luxury residential and commercial properties in key global hubs. We don't just build structures; we architect communities that appreciate fundamentally. We pride our selves with the most roburst partnerships and liquidity invested in the major real estate players in over 75 countries accross the Globe. Our team is ready for you to discuss your next acquisition, management or construction.",
+    "accentColor": "#F5B041",
+    "stats": [
+      {
+        "label": "Total Assets",
+        "value": "$1.2B"
+      },
+      {
+        "label": "Properties",
+        "value": "14"
+      },
+      {
+        "label": "Avg Yield",
+        "value": "8.2%"
+      }
+    ],
+    "chartData": [
+      {
+        "name": "2019",
+        "value": 50
+      },
+      {
+        "name": "2020",
+        "value": 80
+      },
+      {
+        "name": "2021",
+        "value": 150
+      },
+      {
+        "name": "2022",
+        "value": 220
+      },
+      {
+        "name": "2023",
+        "value": 300
+      },
+      {
+        "name": "2024",
+        "value": 420
+      }
+    ],
+    "features": [
+      {
+        "title": "Prime Locations",
+        "text": "Strategic acquisitions exclusively in tier-1 global metropolitan areas.",
+        "iconName": "PieChart"
+      },
+      {
+        "title": "Sustainable Design",
+        "text": "Pioneering eco-friendly luxury with LEED-certified architectural masterpieces.",
+        "iconName": "TrendingUp"
+      }
+    ]
+  },
+  "flora": {
+    "id": "flora",
+    "title": "FLORA & THE FAUNS",
+    "subtitle": "Next-generation agricultural infrastructure.",
+    "theme": "agriculture",
+    "overview": "Flora & The Fauns represents our commitment to food security and sustainable farming. By integrating IoT sensors, automated irrigation, and precision livestock management, we are revolutionizing yield efficiency and animal welfare. Across East Africa alone, Flora partners with over 15,000 commercial crop farmers providing expertise in yield returns advanced agro-tech, we have grown to this number through partnerships with major players in the agri-business system basically running the whole process from production upto consumption. The fauns follows a similar path in handling live stock from basic poultry upto cattle and we have over 10,000 commercial farmers operating under the guidnace of The Fauns to yield absolute returns. Together with our agri-business supply chain, Fort Nekas and its investors under Flora and The Fauns has transacted $75+bn over the past 5 years. We boast a warping 7% increment in agri-business capital in East Africa alone. Our goal is to transcend boaders and capture the global markets. SEE YOU THERE",
+    "accentColor": "#1B4332",
+    "stats": [
+      {
+        "label": "Acres Managed",
+        "value": "12,500"
+      },
+      {
+        "label": "Yield Increase",
+        "value": "+34%"
+      },
+      {
+        "label": "Carbon Offset",
+        "value": "45k Tons"
+      }
+    ],
+    "chartData": [
+      {
+        "name": "2019",
+        "value": 20
+      },
+      {
+        "name": "2020",
+        "value": 35
+      },
+      {
+        "name": "2021",
+        "value": 60
+      },
+      {
+        "name": "2022",
+        "value": 110
+      },
+      {
+        "name": "2023",
+        "value": 180
+      },
+      {
+        "name": "2024",
+        "value": 290
+      }
+    ],
+    "features": [
+      {
+        "title": "Precision Ag-Tech",
+        "text": "Drone mapping and soil sensors for optimized resource allocation.",
+        "iconName": "Activity"
+      },
+      {
+        "title": "Ethical Livestock",
+        "text": "Free-range, digitally monitored herds ensuring maximum health and quality.",
+        "iconName": "ShieldCheck"
+      }
+    ]
+  }
+}
